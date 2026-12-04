@@ -2,9 +2,14 @@
  
 # Release notes
 
+## Release 1.8.1
+- Updated minor/patch versions of dependencies
+- updated spring-parent to 4.1.19
+- updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
+
 ## Release 1.8.0
 - added SNOMED and HL7 interpretation codes to FHIRPath validation
-- updated spring-parent to 4.1.6
+- updated spring-parent to 4.1.11
 - updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.0.7
 - added VEX documents to repository
 
